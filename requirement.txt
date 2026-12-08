@@ -1,1 +1,9 @@
 numpy
+pandas
+matplotlib
+seaborn
+tensorflow
+scikit-learn
+pillow
+opencv-python
+jupyter
