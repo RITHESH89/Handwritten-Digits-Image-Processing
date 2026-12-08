@@ -4,4 +4,3 @@ matplotlib
 seaborn
 tensorflow
 scikit-learn
-pillo
