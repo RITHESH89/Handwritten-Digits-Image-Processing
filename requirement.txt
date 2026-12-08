@@ -4,6 +4,4 @@ matplotlib
 seaborn
 tensorflow
 scikit-learn
-pillow
-opencv-python
-jupyter
+pillo
