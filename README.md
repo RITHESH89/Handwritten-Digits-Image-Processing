@@ -8,7 +8,6 @@ This project focuses on recognizing handwritten digits (0-9) using image process
 - NumPy
 - Matplotlib
 - TensorFlow and Keras
-- Scikit-learn
 
 ## Dataset
 MNIST Handwritten Digits Dataset.
