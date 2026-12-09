@@ -4,7 +4,7 @@
 This project focuses on recognizing handwritten digits (0-9) using image processing and deep learning.
 
 ## Technologies Used
-- Python
+- 
 ## Dataset
 MNIST Handwritten Digits Dataset.
 
