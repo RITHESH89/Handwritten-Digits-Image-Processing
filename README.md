@@ -6,7 +6,6 @@ This project focuses on recognizing handwritten digits (0-9) using image process
 ## Technologies Used
 - Python
 - NumPy
-- Matplotlib
 ## Dataset
 MNIST Handwritten Digits Dataset.
 
