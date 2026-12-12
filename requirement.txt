@@ -5,5 +5,4 @@ seaborn
 tensorflow
 scikit-learn
 pillow
-opencv-python
-jupyter
+opencv-py
