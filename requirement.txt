@@ -3,5 +3,4 @@ pandas
 matplotlib
 seaborn
 tensorflow
-scikit-learn
-pill
+scikit
